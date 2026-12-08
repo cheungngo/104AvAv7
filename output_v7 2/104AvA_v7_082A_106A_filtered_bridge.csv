@@ -1,0 +1,32 @@
+gene,tier,core23,n_layers_p05,n_traits_p05,SMR_vs_TWAS_dir,top_104AvA_meff,Bryois_SMR_p05,Adams_TWAS_ACAT_p05,082AvC_snRNA_p05,082AvF_Blood_p05,106A_DNAm_p05
+ACHE,Tier4_Cholinergic_Gut5HT,True,3,4,Opposing,Anxiety_Strom2026 (p=0.000275),"Excitatory->SCZ_PGC3 (b=-0.23, p=2.83e-02, H4=0.27, pH=0.03)","twas_MDD4a_sleepProb (Z=+3.88, p_ACAT=1.05e-04)",—,—,—
+DLG4,Tier2_HPA_Synaptic,True,3,2,Opposing,SCZ_PGC3 (p=0.000639),"Excitatory->OCD_PGC (b=+3.13, p=3.45e-02, H4=0.01, pH=0.53)","twas_MDD5b_psychomotorSlow (Z=-2.72, p_ACAT=6.57e-03)",—,—,—
+BCHE,Tier4_Cholinergic_Gut5HT,True,3,2,Opposing,Anxiety_Strom2026 (p=0.000173),"Oligodendrocytes->Anxiety_Strom2026 (b=+0.02, p=3.02e-03, H4=0.54, pH=0.62)","twas_MDD2_anhedonia (Z=-2.49, p_ACAT=1.29e-02)",—,—,—
+NFE2L2,Tier3_Mito_Biogenesis,True,3,1,—,MDD8_Concentration (p=0.0359),—,"twas_MDD7_worthless (Z=-2.50, p_ACAT=1.25e-02)",—,"Z_DL=+2.37, p=1.76e-02",—
+CREB1,Tier2_HPA_Synaptic,True,2,4,—,SCZ_PGC3 (p=0.000266),"Oligodendrocytes->SCZ_PGC3 (b=+0.13, p=9.62e-03, H4=0.31, pH=0.79)",—,—,—,—
+GPX1,Tier3_Mito_Biogenesis,True,2,4,—,SCZ_PGC3 (p=0.000698),—,"twas_MDD9_death (Z=+2.24, p_ACAT=2.49e-02)",—,—,—
+BDNF,Tier2_HPA_Synaptic,True,2,3,—,SCZ_PGC3 (p=6.89e-06),—,—,"Microglia (FC=+0.87, p=2.89e-02)",—,—
+SYN2,Tier2_HPA_Synaptic,False,2,3,—,SCZ_PGC3 (p=0.000726),"Astrocytes->SCZ_PGC3 (b=+0.10, p=1.51e-03, H4=0.61, pH=0.19)",—,—,—,—
+NRF1,Tier3_Mito_Biogenesis,True,2,3,—,MDD9_Death (p=0.0204),"Excitatory->MDD7_Worthless (b=-0.36, p=1.82e-02, H4=0.13, pH=0.60)",—,—,—,—
+AKT1,Tier2_HPA_Synaptic,True,2,2,—,MDD3a_WtLoss (p=0.0267),—,"twas_MDD3a_weightLoss (Z=+3.22, p_ACAT=1.27e-03)",—,—,—
+NTRK2,Tier2_HPA_Synaptic,False,2,2,—,Anxiety_Strom2026 (p=0.0058),—,—,"OPCs...COPs (FC=-0.22, p=4.46e-02)",—,—
+PPARA,Tier1_eCB_PPAR,True,2,1,—,OCD_PGC (p=0.022),"Oligodendrocytes->SCZ_PGC3 (b=+0.12, p=4.72e-02, H4=0.02, pH=0.15)",—,—,—,—
+MGLL,Tier1_eCB_PPAR,False,2,1,—,MDD7_Worthless (p=0.049),—,"twas_MDD6_fatigue (Z=-2.93, p_ACAT=3.37e-03)",—,—,—
+NR3C1,Tier2_HPA_Synaptic,True,2,1,—,SCZ_PGC3 (p=0.0288),"Excitatory->SCZ_PGC3 (b=+0.13, p=1.83e-02, H4=0.03, pH=0.81)",—,—,—,—
+SOD2,Tier3_Mito_Biogenesis,True,2,1,—,SCZ_PGC3 (p=0.0131),"Excitatory->eoMDD_Nordic2025 (b=+0.35, p=1.32e-02, H4=0.03, pH=0.39)",—,—,—,—
+TPH1,Tier4_Cholinergic_Gut5HT,False,2,1,—,SCZ_PGC3 (p=9.89e-05),—,"twas_MDD5b_psychomotorSlow (Z=+2.70, p_ACAT=6.94e-03)",—,—,—
+PPARG,Tier1_eCB_PPAR,True,1,3,—,MDD7_Worthless (p=0.000883),—,—,—,—,—
+CNR2,Tier1_eCB_PPAR,False,1,3,—,MDD2_Anhedonia (p=0.0119),—,—,—,—,—
+SIRT1,Tier3_Mito_Biogenesis,True,1,3,—,OCD_PGC (p=0.00129),—,—,—,—,—
+CASP3,Tier3_Mito_Biogenesis,False,1,3,—,SCZ_PGC3 (p=0.00432),—,—,—,—,—
+CHAT,Tier4_Cholinergic_Gut5HT,False,1,3,—,MDD1_Depressed (p=0.000455),—,—,—,—,—
+NAPEPLD,Tier1_eCB_PPAR,False,1,2,—,SCZ_PGC3 (p=0.00977),—,—,—,—,—
+FKBP5,Tier2_HPA_Synaptic,True,1,2,—,MDD5a_PsychomotorFast (p=0.000432),—,—,—,—,—
+HTR1A,Tier4_Cholinergic_Gut5HT,False,1,2,—,SCZ_PGC3 (p=0.000869),—,—,—,—,—
+FAAH,Tier1_eCB_PPAR,True,1,1,—,MDD3b_WtGain (p=0.0411),—,—,—,—,—
+RELA,Tier2_HPA_Synaptic,False,1,1,—,SCZ_PGC3 (p=1.06e-06),—,—,—,—,—
+BCL2,Tier2_HPA_Synaptic,False,1,1,—,SCZ_PGC3 (p=0.000814),—,—,—,—,—
+PPARGC1A,Tier3_Mito_Biogenesis,True,1,1,—,SCZ_PGC3 (p=0.0281),—,—,—,—,—
+MAPK14,Tier3_Mito_Biogenesis,False,1,1,—,MDD8_Concentration (p=0.0481),—,—,—,—,—
+CNR1,Tier1_eCB_PPAR,True,1,0,—,MDD3a_WtLoss (p=0.116),"Excitatory->Anxiety_Strom2026 (b=+0.08, p=2.33e-02, H4=0.02, pH=0.00)",—,—,—,—
+TFAM,Tier3_Mito_Biogenesis,True,1,0,—,MDD2_Anhedonia (p=0.0564),—,—,"Excitatory.neurons (FC=-0.26, p=1.54e-02)",—,—

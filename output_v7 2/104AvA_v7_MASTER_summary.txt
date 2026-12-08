@@ -1,0 +1,169 @@
+==================================================================================================
+STUDY 104AvA v7.0 MASTER SUMMARY | Elapsed: 168.9s | Traits: 17/17 | Bryois Sign-Verified: 100.0% (Primary Strong-IV: 219) | TWAS: 299
+==================================================================================================
+
+1. LOCUS COVERAGE & CHRX AUDIT (Non-Full Coverage Loci)
+gene chr               tier  is_core23  n_traits_covered  n_traits_total  mean_snps_in_50kb            coverage_status
+SYN1   X Tier2_HPA_Synaptic       True                 0              17                0.0 chrX_autosomal_GWAS_absent
+
+2. TOP 20 GENE-LEVEL M_eff + ACAT-V + WAKEFIELD ABF CREDIBLE SETS
+                trait  gene                     tier  n_snps  M_eff  lead_rsid   meff_p   acat_p  top_pip  cs95_size
+             SCZ_PGC3  RELA       Tier2_HPA_Synaptic     197   40.2 rs11227250 0.000001 0.000001   0.2857         15
+             SCZ_PGC3  BDNF       Tier2_HPA_Synaptic     296   71.9  rs4923457 0.000007 0.000003   0.1068         23
+             SCZ_PGC3  TPH1 Tier4_Cholinergic_Gut5HT     214   33.4  rs2137777 0.000099 0.000075   0.1179         24
+    Anxiety_Strom2026  BCHE Tier4_Cholinergic_Gut5HT     656   58.0  rs2048492 0.000173 0.000368   0.1634         61
+             SCZ_PGC3 CREB1       Tier2_HPA_Synaptic     306   58.5  rs7575103 0.000266 0.000195   0.1365         75
+    Anxiety_Strom2026  ACHE Tier4_Cholinergic_Gut5HT     275   56.0  rs6972632 0.000275 0.000591   0.3941         16
+MDD5a_PsychomotorFast FKBP5       Tier2_HPA_Synaptic     651  113.4 rs74853132 0.000432 0.002124   0.7888          2
+       MDD1_Depressed  CHAT Tier4_Cholinergic_Gut5HT     499   97.3 rs72795718 0.000455 0.002296   0.4950        336
+             SCZ_PGC3  DLG4       Tier2_HPA_Synaptic     193   57.2  rs2017365 0.000639 0.000299   0.1134         28
+             SCZ_PGC3  GPX1    Tier3_Mito_Biogenesis     146   31.5 rs11716445 0.000698 0.001130   0.4425         38
+             SCZ_PGC3  SYN2       Tier2_HPA_Synaptic     746  112.8  rs2600231 0.000726 0.000235   0.0483         50
+             SCZ_PGC3  ACHE Tier4_Cholinergic_Gut5HT     293   60.9   rs314370 0.000741 0.000591   0.1540         25
+             SCZ_PGC3  BCL2       Tier2_HPA_Synaptic     815  222.9   rs427065 0.000814 0.002092   0.5957         60
+             SCZ_PGC3 HTR1A Tier4_Cholinergic_Gut5HT     185   51.3   rs749100 0.000869 0.002317   0.5513         27
+       MDD7_Worthless PPARG           Tier1_eCB_PPAR     622  116.1 rs17029008 0.000883 0.004670   0.8793        109
+              OCD_PGC SIRT1    Tier3_Mito_Biogenesis     837  257.9 rs41274100 0.001288 0.004166   0.0021        780
+      MDD4a_SleepProb  ACHE Tier4_Cholinergic_Gut5HT     298   62.9 rs12666989 0.001483 0.000600   0.0821         21
+       MDD1_Depressed CREB1       Tier2_HPA_Synaptic     306   61.4 rs76557125 0.001493 0.007393   0.3225        259
+             SCZ_PGC3 PPARG           Tier1_eCB_PPAR     623  125.4 rs62242119 0.002518 0.003451   0.2603         57
+     eoMDD_Nordic2025  GPX1    Tier3_Mito_Biogenesis     214   51.4 rs73088112 0.002698 0.009835   0.6997         63
+
+3. FAAH C385A (rs324420) DOMAIN META-ANALYSIS & COGNITIVE-vs-ATYPICAL CONTRAST
+                   domain  k_traits  mean_Z_FAAH_LoF  Stouffer_Z_FAAH_LoF  p_two_sided  n_protective_neg  Cochran_Q  I2_pct  FDR_domain
+Atypical_Fatigue_Anabolic         3            0.185                0.321     0.748205                 1       0.90     0.0    0.855092
+    Melancholic_Catabolic         3            0.466                0.808     0.419256                 0       0.06     0.0    0.670809
+      Cognitive_Affective         4           -0.871               -1.743     0.081421                 4       1.36     0.0    0.612009
+              Psychomotor         2           -1.008               -1.426     0.154005                 2       0.02     0.0    0.612009
+          OCD_Anxiety_All         3           -0.054               -0.094     0.925482                 2       0.34     0.0    0.925482
+    Transdiagnostic_Psych         2           -0.375               -0.530     0.595883                 1       2.51    60.1    0.794511
+      All_12_MDD_Symptoms        12           -0.295               -1.024     0.306004                 7       7.13     0.0    0.612009
+            All_17_Traits        17           -0.262               -1.081     0.279598                10      10.14     0.0    0.612009
+  Domain Contrast: {'contrast': 'Cognitive_Affective_minus_Atypical_Fatigue', 'Z_cog': -1.743, 'Z_atyp': 0.321, 'Z_diff': -1.459, 'p_diff_two_sided': 0.1445321881925462}
+
+4. COMPETITIVE 4-TIER DOMAIN ENRICHMENT (10,000x PERMUTATION OLS, Top 16)
+                   domain                     tier  k_traits  mean_rank_biserial  Stouffer_Z_perm  p_one_sided  FDR_meta
+    Transdiagnostic_Psych       Tier2_HPA_Synaptic         2               0.312            2.599     0.004680  0.112320
+          OCD_Anxiety_All Tier4_Cholinergic_Gut5HT         3               0.294            1.756     0.039557  0.474682
+Atypical_Fatigue_Anabolic           Tier1_eCB_PPAR         3               0.188            1.259     0.104084  0.776103
+    Melancholic_Catabolic Tier4_Cholinergic_Gut5HT         3               0.108            1.129     0.129350  0.776103
+    Transdiagnostic_Psych Tier4_Cholinergic_Gut5HT         2               0.262            0.968     0.166499  0.799195
+      Cognitive_Affective Tier4_Cholinergic_Gut5HT         4               0.042            0.574     0.282981  0.942244
+    Melancholic_Catabolic       Tier2_HPA_Synaptic         3               0.025            0.450     0.326408  0.942244
+      Cognitive_Affective           Tier1_eCB_PPAR         4               0.017            0.229     0.409251  0.942244
+              Psychomotor Tier4_Cholinergic_Gut5HT         2               0.024            0.175     0.430608  0.942244
+          OCD_Anxiety_All       Tier2_HPA_Synaptic         3               0.021            0.012     0.495174  0.942244
+Atypical_Fatigue_Anabolic Tier4_Cholinergic_Gut5HT         3               0.014           -0.007     0.502864  0.942244
+              Psychomotor    Tier3_Mito_Biogenesis         2              -0.024           -0.135     0.553584  0.942244
+          OCD_Anxiety_All    Tier3_Mito_Biogenesis         3              -0.095           -0.175     0.569508  0.942244
+    Melancholic_Catabolic    Tier3_Mito_Biogenesis         3              -0.058           -0.473     0.681851  0.942244
+      Cognitive_Affective    Tier3_Mito_Biogenesis         4              -0.030           -0.484     0.685677  0.942244
+              Psychomotor       Tier2_HPA_Synaptic         2              -0.079           -0.487     0.686788  0.942244
+
+5. ALLELE-HARMONIZED BRYOIS 2022 CELL-TYPE SMR (F>=10 PRIMARY FIRST) + HEIDI + CIS-MR + FULL COLOC (Top 25)
+         iv_tier                 trait    gene         celltype   top_rsid        allele_mode  al_flipped  F_stat   b_SMR    p_SMR  FDR_SMR  p_HEIDI  n_cis_iv  b_cis_IVW  p_cis_IVW  PP_H3  PP_H4  PP_H4_cond  steiger_ok
+Primary_StrongIV              SCZ_PGC3    SYN2       Astrocytes   rs184262 snp_pos_harmonized         842   46.03  0.0964 0.001511 0.330854 0.186687         1     0.0964   0.001511 0.3091 0.6149      0.6655        True
+Primary_StrongIV     Anxiety_Strom2026    BCHE Oligodendrocytes  rs2668196 snp_pos_harmonized         157   68.42  0.0245 0.003022 0.330854 0.620304         1     0.0245   0.003022 0.2940 0.5405      0.6477        True
+Primary_StrongIV              SCZ_PGC3    BCHE Oligodendrocytes  rs2668196 snp_pos_harmonized        1039   68.42  0.0265 0.013111 0.815938 0.829056         1     0.0265   0.013111 0.0226 0.1090      0.8285        True
+Primary_StrongIV        MDD7_Worthless    NRF1       Excitatory rs17161218 snp_pos_harmonized          17   17.07 -0.3630 0.018175 0.815938 0.603566         2    -0.2370   0.019405 0.0307 0.1326      0.8118        True
+Primary_StrongIV     Anxiety_Strom2026    NRF1       Excitatory rs17161218 snp_pos_harmonized         285   17.07 -0.0605 0.018629 0.815938 0.718897         2    -0.0322   0.055194 0.0105 0.0554      0.8403        True
+Primary_StrongIV     Anxiety_Strom2026    CNR1       Excitatory  rs4706304 snp_pos_harmonized         241   16.76  0.0788 0.023307 0.850696 0.002971         1     0.0788   0.023307 0.0017 0.0156      0.9039        True
+Primary_StrongIV MDD5a_PsychomotorFast    SYN2       Astrocytes   rs184262 snp_pos_harmonized           9   46.03 -0.1398 0.048401 0.888654 0.244450         1    -0.1398   0.048401 0.1533 0.0674      0.3053        True
+Primary_StrongIV        MDD1_Depressed    NRF1       Inhibitory  rs9656383 snp_pos_harmonized          17   15.37  0.3548 0.053979 0.888654      NaN         0        NaN        NaN 0.0407 0.1287      0.7598        True
+Primary_StrongIV       MDD4b_SleepMore    NRF1       Inhibitory  rs9656383 snp_pos_harmonized          29   15.37 -0.1747 0.059953 0.888654      NaN         0        NaN        NaN 0.0227 0.0430      0.6544        True
+Primary_StrongIV          MDD3b_WtGain NAPEPLD       Excitatory  rs6465880 snp_pos_harmonized           0   15.50 -0.2989 0.061487 0.888654      NaN         0        NaN        NaN 0.0524 0.0976      0.6508        True
+Primary_StrongIV              SCZ_PGC3    BDNF       Excitatory  rs2726826 snp_pos_harmonized         340   16.81  0.0687 0.062889 0.888654      NaN         0        NaN        NaN 0.4162 0.0614      0.1286        True
+Primary_StrongIV               OCD_PGC    MGLL        Microglia   rs893294 snp_pos_harmonized         248   26.85 -1.4763 0.063423 0.888654      NaN         0        NaN        NaN 0.0745 0.1114      0.5994        True
+Primary_StrongIV     Anxiety_Strom2026    SYN2       Astrocytes   rs453131 snp_pos_harmonized         373   46.03  0.0339 0.063573 0.888654      NaN         0        NaN        NaN 0.0209 0.0313      0.5996        True
+Primary_StrongIV           Anxiety_MVP  NFE2L2       Excitatory  rs9941681 snp_pos_harmonized         510   31.91 -0.3458 0.063762 0.888654      NaN         0        NaN        NaN 0.0293 0.0826      0.7385        True
+Primary_StrongIV               OCD_PGC    NRF1       Inhibitory  rs9656383 snp_pos_harmonized         285   15.37  1.1563 0.068272 0.888654      NaN         0        NaN        NaN 0.0490 0.0366      0.4275        True
+Primary_StrongIV MDD5b_PsychomotorSlow  NFE2L2       Excitatory  rs2364847 snp_pos_harmonized           2   31.91  0.1411 0.070328 0.888654      NaN         0        NaN        NaN 0.0181 0.0640      0.7795        True
+Primary_StrongIV               OCD_PGC    MGLL       Excitatory   rs893294 snp_pos_harmonized         248   15.77 -2.4478 0.075434 0.888654      NaN         0        NaN        NaN 0.0230 0.0201      0.4667        True
+Primary_StrongIV     Anxiety_Strom2026  NFE2L2       Excitatory rs10930785 snp_pos_harmonized         502   31.91 -0.0330 0.076665 0.888654      NaN         0        NaN        NaN 0.0106 0.0171      0.6179        True
+Primary_StrongIV          MDD6_Fatigue    BDNF       Excitatory  rs2692495 snp_pos_harmonized          17   16.81  0.2989 0.078004 0.888654      NaN         0        NaN        NaN 0.0102 0.0558      0.8454        True
+Primary_StrongIV        MDD2_Anhedonia  NFE2L2       Excitatory  rs2364847 snp_pos_harmonized          15   31.91 -0.2047 0.090959 0.888654      NaN         0        NaN        NaN 0.0759 0.0623      0.4504        True
+Primary_StrongIV        MDD1_Depressed    NRF1       Excitatory rs11766629 snp_pos_harmonized          17   17.07  0.3239 0.094125 0.888654 0.255458         2     0.2099   0.143509 0.0393 0.3199      0.8906        True
+Primary_StrongIV     Anxiety_Strom2026    BDNF       Excitatory  rs7110708 snp_pos_harmonized         270   16.81  0.0422 0.097983 0.888654      NaN         0        NaN        NaN 0.0079 0.0069      0.4659        True
+Primary_StrongIV              SCZ_PGC3   NTRK2             OPCs  rs1209068 snp_pos_harmonized         919   16.37  0.0639 0.099464 0.888654      NaN         0        NaN        NaN 0.0043 0.0037      0.4678        True
+Primary_StrongIV           Anxiety_MVP    MGLL        Microglia   rs893294 snp_pos_harmonized         246   26.85 -0.1977 0.108331 0.888654      NaN         0        NaN        NaN 0.0369 0.0502      0.5767        True
+Primary_StrongIV       MDD4b_SleepMore  NFE2L2       Excitatory  rs2364847 snp_pos_harmonized           2   31.91  0.1294 0.114254 0.888654      NaN         0        NaN        NaN 0.0387 0.0472      0.5496        True
+
+6A. ACAT-CALIBRATED ADAMS 2024 SYMPTOM TWAS (Top 25 by p_ACAT)
+              symptom_twas   gene                     tier  n_tissues  TWAS_Z   TWAS_p  FDR_TWAS_ACAT  median_Z                   top_tissue sign_concordance
+      twas_MDD4a_sleepProb   ACHE Tier4_Cholinergic_Gut5HT          5   3.879 0.000105       0.031305     3.933 Brain_Frontal_Cortex_BA9_spr            4/5 +
+     twas_MDD3a_weightLoss   AKT1       Tier2_HPA_Synaptic          4   3.222 0.001271       0.190024     2.369 Brain_Caudate_basal_ganglia_            4/4 +
+         twas_MDD6_fatigue   MGLL           Tier1_eCB_PPAR          2  -2.932 0.003371       0.335977    -0.892 Brain_Nucleus_accumbens_basa            1/2 +
+twas_MDD5b_psychomotorSlow   DLG4       Tier2_HPA_Synaptic          6  -2.718 0.006571       0.415272    -0.208 Brain_Caudate_basal_ganglia_            4/6 -
+twas_MDD5b_psychomotorSlow   TPH1 Tier4_Cholinergic_Gut5HT          5   2.700 0.006944       0.415272     2.773 Brain_Frontal_Cortex_BA9_spr            5/5 +
+           twas_MDD9_death   TPH1 Tier4_Cholinergic_Gut5HT          5   2.594 0.009500       0.473412     2.430 Brain_Nucleus_accumbens_basa            5/5 +
+       twas_MDD7_worthless NFE2L2    Tier3_Mito_Biogenesis          5  -2.497 0.012527       0.481596    -2.579 Brain_Nucleus_accumbens_basa            4/5 -
+       twas_MDD2_anhedonia   BCHE Tier4_Cholinergic_Gut5HT          4  -2.487 0.012886       0.481596    -2.584 Brain_Nucleus_accumbens_basa            4/4 -
+           twas_MDD9_death   GPX1    Tier3_Mito_Biogenesis          6   2.243 0.024908       0.827512     2.346 Brain_Nucleus_accumbens_basa            6/6 +
+twas_MDD5a_psychomotorFast   GPX1    Tier3_Mito_Biogenesis          6   2.087 0.036915       0.948954     2.032 Brain_Hippocampus_spredixcan            6/6 +
+      twas_MDD4b_sleepMore NFE2L2    Tier3_Mito_Biogenesis          5   2.015 0.043907       0.948954     0.380 Brain_Hippocampus_spredixcan            4/5 +
+       twas_MDD7_worthless  NTRK2       Tier2_HPA_Synaptic          1   1.949 0.051303       0.948954     1.949 Brain_Frontal_Cortex_BA9_spr            1/1 +
+       twas_MDD1_depressed   NRF1    Tier3_Mito_Biogenesis          6   1.912 0.055935       0.948954     0.302 Brain_Frontal_Cortex_BA9_spr            6/6 +
+           twas_MDD9_death NFE2L2    Tier3_Mito_Biogenesis          5  -1.835 0.066530       0.948954    -1.469 Brain_Hippocampus_spredixcan            4/5 -
+       twas_MDD2_anhedonia   AKT1       Tier2_HPA_Synaptic          4   1.832 0.066957       0.948954     1.538 Brain_Nucleus_accumbens_basa            4/4 +
+         twas_MDD6_fatigue  PPARG           Tier1_eCB_PPAR          5  -1.780 0.075122       0.948954    -1.896    Brain_Amygdala_spredixcan            5/5 -
+twas_MDD5b_psychomotorSlow   MGLL           Tier1_eCB_PPAR          2  -1.776 0.075724       0.948954    -1.671 Brain_Nucleus_accumbens_basa            2/2 -
+twas_MDD5a_psychomotorFast   FAAH           Tier1_eCB_PPAR          6   1.746 0.080870       0.948954     1.577    Brain_Amygdala_spredixcan            6/6 +
+       twas_MDD1_depressed   ACHE Tier4_Cholinergic_Gut5HT          5  -1.737 0.082306       0.948954    -1.847 Brain_Anterior_cingulate_cor            4/5 -
+twas_MDD5b_psychomotorSlow   NRF1    Tier3_Mito_Biogenesis          6   1.731 0.083390       0.948954     1.863 Brain_Hippocampus_spredixcan            6/6 +
+      twas_MDD4a_sleepProb  NTRK2       Tier2_HPA_Synaptic          1   1.725 0.084617       0.948954     1.725 Brain_Frontal_Cortex_BA9_spr            1/1 +
+      twas_MDD4b_sleepMore   FAAH           Tier1_eCB_PPAR          6  -1.718 0.085820       0.948954    -1.680 Brain_Caudate_basal_ganglia_            6/6 -
+         twas_MDD6_fatigue  PPARA           Tier1_eCB_PPAR          1   1.712 0.086947       0.948954     1.712 Brain_Caudate_basal_ganglia_            1/1 +
+   twas_MDD8_concentration   MGLL           Tier1_eCB_PPAR          2  -1.709 0.087388       0.948954    -1.141 Brain_Hippocampus_spredixcan            2/2 -
+       twas_MDD2_anhedonia   MGLL           Tier1_eCB_PPAR          2  -1.709 0.087404       0.948954    -1.500 Brain_Hippocampus_spredixcan            2/2 -
+
+6B. WITHIN-GENE 12-SYMPTOM POLARITY & HETEROGENEITY AUDIT (Top 15 by p_het)
+   gene                     tier  k_symptoms  Cochran_Q  I2_pct    p_het  Z_Atypical  Z_Melancholic  Z_Cognitive  Z_Atyp_minus_Mel  p_Atyp_vs_Mel  Z_Atyp_minus_Cog  p_Atyp_vs_Cog                   max_pos_symptom                   max_neg_symptom  FDR_het
+   ACHE Tier4_Cholinergic_Gut5HT          12      24.21    54.6 0.011895       -0.14           3.03        -1.60             -2.24       0.024955              1.04       0.299694       twas_MDD4a_sleepProb(+3.88)        twas_MDD1_depressed(-1.74) 0.297367
+   MGLL           Tier1_eCB_PPAR          12      18.29    39.9 0.075062       -2.62           1.70        -2.54             -3.05       0.002251             -0.06       0.953861       twas_MDD4a_sleepProb(+1.21)          twas_MDD6_fatigue(-2.93) 0.517639
+   DLG4       Tier2_HPA_Synaptic          12      18.13    39.3 0.078673        0.68          -0.58         0.43              0.89       0.371725              0.18       0.855709          twas_MDD6_fatigue(+1.64) twas_MDD5b_psychomotorSlow(-2.72) 0.517639
+ NFE2L2    Tier3_Mito_Biogenesis          12      17.95    38.7 0.082822        0.88          -1.16        -0.81              1.45       0.148173              1.20       0.230567       twas_MDD4b_sleepMore(+2.02)        twas_MDD7_worthless(-2.50) 0.517639
+   TPH1 Tier4_Cholinergic_Gut5HT          12      16.55    33.5 0.122010        0.45           0.61         0.17             -0.11       0.910287              0.20       0.841700 twas_MDD5b_psychomotorSlow(+2.70)        twas_MDD2_anhedonia(-0.92) 0.610050
+   AKT1       Tier2_HPA_Synaptic          12      15.63    29.6 0.155398        1.11           1.73         0.70             -0.44       0.661646              0.29       0.770877      twas_MDD3a_weightLoss(+3.22) twas_MDD5a_psychomotorFast(-1.18) 0.647491
+  PPARG           Tier1_eCB_PPAR          12      14.04    21.6 0.230883       -0.48           0.33        -1.74             -0.58       0.562659              0.89       0.375385 twas_MDD5a_psychomotorFast(+1.69)          twas_MDD6_fatigue(-1.78) 0.798047
+   FAAH           Tier1_eCB_PPAR          12      13.61    19.2 0.255375        0.07          -0.43         2.66              0.35       0.726437             -1.83       0.066907 twas_MDD5a_psychomotorFast(+1.75)       twas_MDD4b_sleepMore(-1.72) 0.798047
+NAPEPLD           Tier1_eCB_PPAR          12      11.43     3.8 0.407942       -0.83           0.94         1.65             -1.25       0.210237             -1.75       0.079873        twas_MDD2_anhedonia(+1.56)      twas_MDD3b_weightGain(-1.38) 0.978546
+   GPX1    Tier3_Mito_Biogenesis          12      11.29     2.6 0.418890        0.24           1.84         0.88             -1.13       0.259497             -0.45       0.651847            twas_MDD9_death(+2.24)          twas_MDD6_fatigue(-1.38) 0.978546
+  PPARA           Tier1_eCB_PPAR          12       8.86     0.0 0.634395        0.57           0.91        -0.17             -0.24       0.812508              0.53       0.596712          twas_MDD6_fatigue(+1.71)        twas_MDD7_worthless(-1.34) 0.978546
+ MAPK14    Tier3_Mito_Biogenesis          12       8.06     0.0 0.708340        0.94          -0.34        -1.95              0.90       0.366502              2.04       0.041364      twas_MDD3b_weightGain(+1.39)        twas_MDD1_depressed(-1.59) 0.978546
+   BCHE Tier4_Cholinergic_Gut5HT          12       7.98     0.0 0.715114       -0.00          -0.29        -1.85              0.20       0.840171              1.31       0.190519       twas_MDD4a_sleepProb(+0.62)        twas_MDD2_anhedonia(-2.49) 0.978546
+   SOD2    Tier3_Mito_Biogenesis          12       7.21     0.0 0.781869        0.04           1.33         0.48             -0.91       0.364555             -0.31       0.755949 twas_MDD5a_psychomotorFast(+1.52)        twas_MDD1_depressed(-0.92) 0.978546
+  FKBP5       Tier2_HPA_Synaptic          12       7.10     0.0 0.790706        1.45          -0.98        -0.27              1.71       0.086486              1.22       0.223477       twas_MDD4b_sleepMore(+1.19)      twas_MDD3a_weightLoss(-1.52) 0.978546
+
+7. SIGNIFICANCE-FILTERED MULTI-OMIC BRIDGE (p < 0.05 ACROSS M_eff, SMR, ACAT-TWAS, 082A, 106A)
+    gene                     tier  core23  n_layers_p05  n_traits_p05 SMR_vs_TWAS_dir                    top_104AvA_meff                                                              Bryois_SMR_p05                                   Adams_TWAS_ACAT_p05                          082AvC_snRNA_p05       082AvF_Blood_p05 106A_DNAm_p05
+    ACHE Tier4_Cholinergic_Gut5HT    True             3             4        Opposing     Anxiety_Strom2026 (p=0.000275)                Excitatory->SCZ_PGC3 (b=-0.23, p=2.83e-02, H4=0.27, pH=0.03)       twas_MDD4a_sleepProb (Z=+3.88, p_ACAT=1.05e-04)                                         —                      —             —
+    DLG4       Tier2_HPA_Synaptic    True             3             2        Opposing              SCZ_PGC3 (p=0.000639)                 Excitatory->OCD_PGC (b=+3.13, p=3.45e-02, H4=0.01, pH=0.53) twas_MDD5b_psychomotorSlow (Z=-2.72, p_ACAT=6.57e-03)                                         —                      —             —
+    BCHE Tier4_Cholinergic_Gut5HT    True             3             2        Opposing     Anxiety_Strom2026 (p=0.000173) Oligodendrocytes->Anxiety_Strom2026 (b=+0.02, p=3.02e-03, H4=0.54, pH=0.62)        twas_MDD2_anhedonia (Z=-2.49, p_ACAT=1.29e-02)                                         —                      —             —
+  NFE2L2    Tier3_Mito_Biogenesis    True             3             1               —      MDD8_Concentration (p=0.0359)                                                                           —        twas_MDD7_worthless (Z=-2.50, p_ACAT=1.25e-02)                                         — Z_DL=+2.37, p=1.76e-02             —
+   CREB1       Tier2_HPA_Synaptic    True             2             4               —              SCZ_PGC3 (p=0.000266)          Oligodendrocytes->SCZ_PGC3 (b=+0.13, p=9.62e-03, H4=0.31, pH=0.79)                                                     —                                         —                      —             —
+    GPX1    Tier3_Mito_Biogenesis    True             2             4               —              SCZ_PGC3 (p=0.000698)                                                                           —            twas_MDD9_death (Z=+2.24, p_ACAT=2.49e-02)                                         —                      —             —
+    BDNF       Tier2_HPA_Synaptic    True             2             3               —              SCZ_PGC3 (p=6.89e-06)                                                                           —                                                     —          Microglia (FC=+0.87, p=2.89e-02)                      —             —
+    SYN2       Tier2_HPA_Synaptic   False             2             3               —              SCZ_PGC3 (p=0.000726)                Astrocytes->SCZ_PGC3 (b=+0.10, p=1.51e-03, H4=0.61, pH=0.19)                                                     —                                         —                      —             —
+    NRF1    Tier3_Mito_Biogenesis    True             2             3               —              MDD9_Death (p=0.0204)          Excitatory->MDD7_Worthless (b=-0.36, p=1.82e-02, H4=0.13, pH=0.60)                                                     —                                         —                      —             —
+    AKT1       Tier2_HPA_Synaptic    True             2             2               —            MDD3a_WtLoss (p=0.0267)                                                                           —      twas_MDD3a_weightLoss (Z=+3.22, p_ACAT=1.27e-03)                                         —                      —             —
+   NTRK2       Tier2_HPA_Synaptic   False             2             2               —       Anxiety_Strom2026 (p=0.0058)                                                                           —                                                     —        OPCs...COPs (FC=-0.22, p=4.46e-02)                      —             —
+   PPARA           Tier1_eCB_PPAR    True             2             1               —                  OCD_PGC (p=0.022)          Oligodendrocytes->SCZ_PGC3 (b=+0.12, p=4.72e-02, H4=0.02, pH=0.15)                                                     —                                         —                      —             —
+    MGLL           Tier1_eCB_PPAR   False             2             1               —           MDD7_Worthless (p=0.049)                                                                           —          twas_MDD6_fatigue (Z=-2.93, p_ACAT=3.37e-03)                                         —                      —             —
+   NR3C1       Tier2_HPA_Synaptic    True             2             1               —                SCZ_PGC3 (p=0.0288)                Excitatory->SCZ_PGC3 (b=+0.13, p=1.83e-02, H4=0.03, pH=0.81)                                                     —                                         —                      —             —
+    SOD2    Tier3_Mito_Biogenesis    True             2             1               —                SCZ_PGC3 (p=0.0131)        Excitatory->eoMDD_Nordic2025 (b=+0.35, p=1.32e-02, H4=0.03, pH=0.39)                                                     —                                         —                      —             —
+    TPH1 Tier4_Cholinergic_Gut5HT   False             2             1               —              SCZ_PGC3 (p=9.89e-05)                                                                           — twas_MDD5b_psychomotorSlow (Z=+2.70, p_ACAT=6.94e-03)                                         —                      —             —
+   PPARG           Tier1_eCB_PPAR    True             1             3               —        MDD7_Worthless (p=0.000883)                                                                           —                                                     —                                         —                      —             —
+    CNR2           Tier1_eCB_PPAR   False             1             3               —          MDD2_Anhedonia (p=0.0119)                                                                           —                                                     —                                         —                      —             —
+   SIRT1    Tier3_Mito_Biogenesis    True             1             3               —                OCD_PGC (p=0.00129)                                                                           —                                                     —                                         —                      —             —
+   CASP3    Tier3_Mito_Biogenesis   False             1             3               —               SCZ_PGC3 (p=0.00432)                                                                           —                                                     —                                         —                      —             —
+    CHAT Tier4_Cholinergic_Gut5HT   False             1             3               —        MDD1_Depressed (p=0.000455)                                                                           —                                                     —                                         —                      —             —
+ NAPEPLD           Tier1_eCB_PPAR   False             1             2               —               SCZ_PGC3 (p=0.00977)                                                                           —                                                     —                                         —                      —             —
+   FKBP5       Tier2_HPA_Synaptic    True             1             2               — MDD5a_PsychomotorFast (p=0.000432)                                                                           —                                                     —                                         —                      —             —
+   HTR1A Tier4_Cholinergic_Gut5HT   False             1             2               —              SCZ_PGC3 (p=0.000869)                                                                           —                                                     —                                         —                      —             —
+    FAAH           Tier1_eCB_PPAR    True             1             1               —            MDD3b_WtGain (p=0.0411)                                                                           —                                                     —                                         —                      —             —
+    RELA       Tier2_HPA_Synaptic   False             1             1               —              SCZ_PGC3 (p=1.06e-06)                                                                           —                                                     —                                         —                      —             —
+    BCL2       Tier2_HPA_Synaptic   False             1             1               —              SCZ_PGC3 (p=0.000814)                                                                           —                                                     —                                         —                      —             —
+PPARGC1A    Tier3_Mito_Biogenesis    True             1             1               —                SCZ_PGC3 (p=0.0281)                                                                           —                                                     —                                         —                      —             —
+  MAPK14    Tier3_Mito_Biogenesis   False             1             1               —      MDD8_Concentration (p=0.0481)                                                                           —                                                     —                                         —                      —             —
+    CNR1           Tier1_eCB_PPAR    True             1             0               —             MDD3a_WtLoss (p=0.116)       Excitatory->Anxiety_Strom2026 (b=+0.08, p=2.33e-02, H4=0.02, pH=0.00)                                                     —                                         —                      —             —
+    TFAM    Tier3_Mito_Biogenesis    True             1             0               —          MDD2_Anhedonia (p=0.0564)                                                                           —                                                     — Excitatory.neurons (FC=-0.26, p=1.54e-02)                      —             —
